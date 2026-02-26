@@ -3,10 +3,10 @@ import { QuizContext } from "../../context/Quiz"
 
 import Quiz from "../../img/quiz.svg"
 
-import "./welcome.css"
+import "./Welcome.css"
 
 const Welcome = () => {
-  const [quizState, dispatch] = useContext(QuizContext)
+  const [dispatch] = useContext(QuizContext)
   return (
     <div id="welcome">
       <h2>Seja ben-vindo</h2>
